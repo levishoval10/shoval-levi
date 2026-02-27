@@ -1,0 +1,5 @@
+{
+  "name": "flights-manegment-system",
+  "description": "A comprehensive management system for flight instructors to track trainees, license validity, theory progress, flight syllabus, and financial payments.",
+  "requestFramePermissions": []
+}
